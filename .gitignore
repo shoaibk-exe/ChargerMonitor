@@ -1,0 +1,16 @@
+# Compiled objects
+*.o
+*.res
+*.obj
+
+# Build output — distribute via Releases, not committed to repo
+ChargerMonitor.exe
+
+# IDE files
+.vscode/
+.vs/
+*.user
+
+# OS files
+Thumbs.db
+.DS_Store
